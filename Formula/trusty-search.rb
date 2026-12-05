@@ -5,21 +5,21 @@
 class TrustySearch < Formula
   desc "trusty-tools: trusty-search binary"
   homepage "https://github.com/bobmatnyc/trusty-tools"
-  version "1.1.1"
+  version "1.2.0"
 
   # macOS arm64 (Apple Silicon) pre-built binary
   on_macos do
     on_arm do
-      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-search-v1.1.1/trusty-search-1.1.1-aarch64-apple-darwin.tar.gz"
-      sha256 "24e366041e20e857f098118b56df9cd70451086466136e2a1efbe667461da2cc"
+      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-search-v1.2.0/trusty-search-1.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "b766d1a65b0d1500cecb7dc55e81bcb11decc15cfe0d311e1b14ebb064369db1"
     end
   end
 
   # Linux x86_64 (glibc 2.17+) pre-built binary
   on_linux do
     on_intel do
-      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-search-v1.1.1/trusty-search-1.1.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c57774aded315932a9266966215e47c757eee7412160d16453b4a0034ffea32b"
+      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-search-v1.2.0/trusty-search-1.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5b0365da745d7294530622461780712c05adf3aff7c4038f08ec6454fedf7963"
     end
   end
 
