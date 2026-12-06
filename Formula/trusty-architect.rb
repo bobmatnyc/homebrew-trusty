@@ -5,21 +5,21 @@
 class TrustyArchitect < Formula
   desc "trusty-tools: trusty-architect binary"
   homepage "https://github.com/bobmatnyc/trusty-tools"
-  version "0.4.7"
+  version "0.4.8"
 
   # macOS arm64 (Apple Silicon) pre-built binary
   on_macos do
     on_arm do
-      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-architect-v0.4.7/trusty-architect-0.4.7-aarch64-apple-darwin.tar.gz"
-      sha256 "e1aecf3ac87872e758e7e334ff5a9cd7c31e6f559e9b731a35559b1a01462155"
+      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-architect-v0.4.8/trusty-architect-0.4.8-aarch64-apple-darwin.tar.gz"
+      sha256 "d43d33d2c02ad02e273f870ecc0643b5acba608a9d08bc197e2a841de21989d5"
     end
   end
 
   # Linux x86_64 (glibc 2.17+) pre-built binary
   on_linux do
     on_intel do
-      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-architect-v0.4.7/trusty-architect-0.4.7-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "682a8115b5fdc3fe3a75f3f1748a87e684582faafbfd6603adc26c8a2f898dfb"
+      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-architect-v0.4.8/trusty-architect-0.4.8-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "38c5793011dc03de6c3de0db522bac7c0c7faa51332691c12108ad02ef2b354c"
     end
   end
 
@@ -27,20 +27,29 @@ class TrustyArchitect < Formula
     bin.install "trusty-architect-sched"
     bin.install "trusty-architect-aliases"
     bin.install "trusty-architect-brief-id"
+    bin.install "trusty-architect-build-pipeline"
     bin.install "trusty-architect-cli-profile"
+    bin.install "trusty-architect-commit-hooks"
     bin.install "trusty-architect-dashboard-db"
     bin.install "trusty-architect-dashboard-jsonl"
     bin.install "trusty-architect-dashboard-updates"
     bin.install "trusty-architect-dream-catchup"
     bin.install "trusty-architect-gh-session-track"
+    bin.install "trusty-architect-hooks"
     bin.install "trusty-architect-ids36"
     bin.install "trusty-architect-il"
     bin.install "trusty-architect-il-agent"
+    bin.install "trusty-architect-il-jobs"
     bin.install "trusty-architect-inbox"
+    bin.install "trusty-architect-instructions"
     bin.install "trusty-architect-level-lint"
+    bin.install "trusty-architect-mcp"
+    bin.install "trusty-architect-project-lifecycle"
     bin.install "trusty-architect-rc"
     bin.install "trusty-architect-replay"
     bin.install "trusty-architect-ruling-pack"
+    bin.install "trusty-architect-secondary-guard"
+    bin.install "trusty-architect-session"
     bin.install "trusty-architect-share-requests"
     bin.install "trusty-architect-spec-drift-check"
     bin.install "trusty-architect-stale-tasks"
@@ -48,6 +57,7 @@ class TrustyArchitect < Formula
     bin.install "trusty-architect-state-archive"
     bin.install "trusty-architect-statusline-tee"
     bin.install "trusty-architect-task-wait-check"
+    bin.install "trusty-architect-tasks"
     bin.install "trusty-architect-usage"
     bin.install "trusty-architect-usage-probe"
     bin.install "trusty-architect-verify-claim"
