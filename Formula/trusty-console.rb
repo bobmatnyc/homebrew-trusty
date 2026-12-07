@@ -5,21 +5,21 @@
 class TrustyConsole < Formula
   desc "trusty-tools: trusty-console binary"
   homepage "https://github.com/bobmatnyc/trusty-tools"
-  version "0.14.2"
+  version "0.14.3"
 
   # macOS arm64 (Apple Silicon) pre-built binary
   on_macos do
     on_arm do
-      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-console-v0.14.2/trusty-console-0.14.2-aarch64-apple-darwin.tar.gz"
-      sha256 "872e2f15b08ea1d4d3cad68870261efbcbacfffac7ba5b6c100ae99cfc91886f"
+      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-console-v0.14.3/trusty-console-0.14.3-aarch64-apple-darwin.tar.gz"
+      sha256 "a24c6f5c44fd6955815c954c3b9b7eb7bd44d75654ae66488fe2620ac479f96c"
     end
   end
 
   # Linux x86_64 (glibc 2.17+) pre-built binary
   on_linux do
     on_intel do
-      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-console-v0.14.2/trusty-console-0.14.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9399a1e9d86c49456f100524eea45c6f876a80abbec9445d23658d697d2375c6"
+      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-console-v0.14.3/trusty-console-0.14.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4ed272f829d04405b6fa5a741384518d81390f2abe4ae901e747fc17090588a9"
     end
   end
 
