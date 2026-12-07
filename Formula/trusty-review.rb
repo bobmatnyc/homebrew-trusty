@@ -5,21 +5,21 @@
 class TrustyReview < Formula
   desc "trusty-tools: trusty-review binary"
   homepage "https://github.com/bobmatnyc/trusty-tools"
-  version "0.42.2"
+  version "0.42.3"
 
   # macOS arm64 (Apple Silicon) pre-built binary
   on_macos do
     on_arm do
-      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-review-v0.42.2/trusty-review-0.42.2-aarch64-apple-darwin.tar.gz"
-      sha256 "c76d60cbd2d721a21d8ecceb74199217e05e28d7be316904ca97f1ecf0bdf949"
+      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-review-v0.42.3/trusty-review-0.42.3-aarch64-apple-darwin.tar.gz"
+      sha256 "5e032b312b23b581d12894b8fea513ab730c53e8b77e4b20961a1164f2d9a3e4"
     end
   end
 
   # Linux x86_64 (glibc 2.17+) pre-built binary
   on_linux do
     on_intel do
-      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-review-v0.42.2/trusty-review-0.42.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "019b54f0bb3504ef132969bcf1992fffa0a0b107cdcfb349bab49a73c0a341dc"
+      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-review-v0.42.3/trusty-review-0.42.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ab19c30320357c11700b33ecf8d17732b833b16a75556b01ed634622a8b10794"
     end
   end
 
