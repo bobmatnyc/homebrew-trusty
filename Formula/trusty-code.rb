@@ -5,21 +5,21 @@
 class TrustyCode < Formula
   desc "trusty-tools: trusty-code binary"
   homepage "https://github.com/bobmatnyc/trusty-tools"
-  version "0.8.2"
+  version "0.8.4"
 
   # macOS arm64 (Apple Silicon) pre-built binary
   on_macos do
     on_arm do
-      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-code-v0.8.2/trusty-code-0.8.2-aarch64-apple-darwin.tar.gz"
-      sha256 "ab80308ccfc1d92bac69f2d166b280c4933953d91374e6f93bd3231f3e14729c"
+      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-code-v0.8.4/trusty-code-0.8.4-aarch64-apple-darwin.tar.gz"
+      sha256 "95873bef4dc3e5d14e510b301289a8102abf6b7bc75e1ded1f92dd142a6500b3"
     end
   end
 
   # Linux x86_64 (glibc 2.17+) pre-built binary
   on_linux do
     on_intel do
-      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-code-v0.8.2/trusty-code-0.8.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "58678eb3e3b3c4ed810adc6d761888de38f54ca52ae98a35b500f54f80fb87ee"
+      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-code-v0.8.4/trusty-code-0.8.4-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "f0704035eb4c8c9adccfd020b83b700f3474ec1745e8647c9052f7d6a24dc769"
     end
   end
 
