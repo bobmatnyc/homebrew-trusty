@@ -5,21 +5,21 @@
 class TrustyMemory < Formula
   desc "trusty-tools: trusty-memory binary"
   homepage "https://github.com/bobmatnyc/trusty-tools"
-  version "1.1.2"
+  version "1.1.3"
 
   # macOS arm64 (Apple Silicon) pre-built binary
   on_macos do
     on_arm do
-      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-memory-v1.1.2/trusty-memory-1.1.2-aarch64-apple-darwin.tar.gz"
-      sha256 "f458f6a33805915c2a8826f27ad9da509ef933428091ae925b4afebf2691eb43"
+      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-memory-v1.1.3/trusty-memory-1.1.3-aarch64-apple-darwin.tar.gz"
+      sha256 "4af10832544d7ec19136d6d01041b53c183d1af3edbc2650b06d084ccbfbea6a"
     end
   end
 
   # Linux x86_64 (glibc 2.17+) pre-built binary
   on_linux do
     on_intel do
-      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-memory-v1.1.2/trusty-memory-1.1.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "14cca6aa10a0b79259a8a586f2500ce4c49e3f7ef4f4c7b21aa5224deb02057b"
+      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-memory-v1.1.3/trusty-memory-1.1.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2fbd0f1b77b8909e26027c3a70d5d0151a230b935e18a87001c3bf60a5162b9d"
     end
   end
 
