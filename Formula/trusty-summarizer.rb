@@ -5,21 +5,21 @@
 class TrustySummarizer < Formula
   desc "trusty-tools: trusty-summarizer binary"
   homepage "https://github.com/bobmatnyc/trusty-tools"
-  version "0.2.0"
+  version "0.2.2"
 
   # macOS arm64 (Apple Silicon) pre-built binary
   on_macos do
     on_arm do
-      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-summarizer-v0.2.0/trusty-summarizer-0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "ef54757c570144b0a3294be5c7b40c825802a658d8e5b483faba5c4f12f21c56"
+      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-summarizer-v0.2.2/trusty-summarizer-0.2.2-aarch64-apple-darwin.tar.gz"
+      sha256 "88fc7f42e9e5ce9e2bef8ac84c4a2e802b711ff13d5ba42153d4d20a08beed49"
     end
   end
 
   # Linux x86_64 (glibc 2.17+) pre-built binary
   on_linux do
     on_intel do
-      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-summarizer-v0.2.0/trusty-summarizer-0.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6b20941b4117efe76cc981ed324934e2dd668866fc953daea62e8b4ccd98433b"
+      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-summarizer-v0.2.2/trusty-summarizer-0.2.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4754e04d928e4828e326078a924cf30950fd52ad425ba21fd355656e3ba12eff"
     end
   end
 
