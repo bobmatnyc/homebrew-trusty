@@ -5,21 +5,21 @@
 class TrustyInstaller < Formula
   desc "trusty-tools: trusty-installer binary"
   homepage "https://github.com/bobmatnyc/trusty-tools"
-  version "0.17.8"
+  version "0.18.0"
 
   # macOS arm64 (Apple Silicon) pre-built binary
   on_macos do
     on_arm do
-      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-installer-v0.17.8/trusty-installer-0.17.8-aarch64-apple-darwin.tar.gz"
-      sha256 "5d680cd05735dc4118e7b7d80e8ce8363c4f0f65134ff5742bfd2fcac748e531"
+      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-installer-v0.18.0/trusty-installer-0.18.0-aarch64-apple-darwin.tar.gz"
+      sha256 "5e31b82d0ed51949d5fc7ea691e599ce16a4b38feb0c7b89f4a119110b70e54c"
     end
   end
 
   # Linux x86_64 (glibc 2.17+) pre-built binary
   on_linux do
     on_intel do
-      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-installer-v0.17.8/trusty-installer-0.17.8-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "34a8ad39a14520cbf8f4f5bb1a277eb96d3936b9e3ee458b95a63f18b7845812"
+      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-installer-v0.18.0/trusty-installer-0.18.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "3877046240e19cd5a5ed1d10ffffe20f0d73d8105fa7929ee5ae695dee790ebf"
     end
   end
 
