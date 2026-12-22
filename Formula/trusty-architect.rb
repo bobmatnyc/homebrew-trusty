@@ -5,21 +5,21 @@
 class TrustyArchitect < Formula
   desc "trusty-tools: trusty-architect binary"
   homepage "https://github.com/bobmatnyc/trusty-tools"
-  version "0.4.8"
+  version "0.4.9"
 
   # macOS arm64 (Apple Silicon) pre-built binary
   on_macos do
     on_arm do
-      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-architect-v0.4.8/trusty-architect-0.4.8-aarch64-apple-darwin.tar.gz"
-      sha256 "d43d33d2c02ad02e273f870ecc0643b5acba608a9d08bc197e2a841de21989d5"
+      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-architect-v0.4.9/trusty-architect-0.4.9-aarch64-apple-darwin.tar.gz"
+      sha256 "d210a5c66d526f8ea84913fe6ac6d0bcd7d4f43001f245447d2c4c427342ecfb"
     end
   end
 
   # Linux x86_64 (glibc 2.17+) pre-built binary
   on_linux do
     on_intel do
-      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-architect-v0.4.8/trusty-architect-0.4.8-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "38c5793011dc03de6c3de0db522bac7c0c7faa51332691c12108ad02ef2b354c"
+      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-architect-v0.4.9/trusty-architect-0.4.9-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "4c70f44bfedf1166bc79c50188e2e5fe345bb29badab193d7c1e288d84aba495"
     end
   end
 
