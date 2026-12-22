@@ -5,23 +5,23 @@
 class TrustyMpm < Formula
   desc "trusty-tools: trusty-mpm binary"
   homepage "https://github.com/bobmatnyc/trusty-tools"
-  version "1.16.3"
+  version "2.0.0"
 
   depends_on "rtk"
 
   # macOS arm64 (Apple Silicon) pre-built binary
   on_macos do
     on_arm do
-      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-mpm-v1.16.3/trusty-mpm-1.16.3-aarch64-apple-darwin.tar.gz"
-      sha256 "fef739f47ceb60ce4684f8b628310292028d66ba485d7b7b5627ff242bd1d544"
+      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-mpm-v2.0.0/trusty-mpm-2.0.0-aarch64-apple-darwin.tar.gz"
+      sha256 "809669dcd94c269dfac73915e591b9afa1981ea995352e56c0a74e1bde6d4dc7"
     end
   end
 
   # Linux x86_64 (glibc 2.17+) pre-built binary
   on_linux do
     on_intel do
-      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-mpm-v1.16.3/trusty-mpm-1.16.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "211e563a7fbf10a2b44b4130d2daee256693a806573bdb0b38d42b4d98237ef9"
+      url "https://github.com/bobmatnyc/trusty-tools/releases/download/trusty-mpm-v2.0.0/trusty-mpm-2.0.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "fedcd52199d71fd1f2c0788e93f698c53983638424970aed4f3d23bb90f110c0"
     end
   end
 
